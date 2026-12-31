@@ -151,5 +151,13 @@ export const projects: Project[] = [
         approach: "Analyze a brief or repository and generate task breakdowns, agent files, and tool-specific integration bundles.",
         resultsMetrics: ["Local workspace generator"], githubUrl: "https://github.com/Haadesx/M-Agent",
     },
+    {
+        slug: "privacy-pre-router", title: "Privacy Pre-Router",
+        shortDescription: "A local Python proxy that masks supported identifiers before sending plain-text chat to a model provider and restores them in the reply.",
+        category: ["AI Systems", "Privacy"], techStack: ["Python", "HTTP", "OpenAI-compatible API"],
+        problem: "A prompt can include contact details or other identifiers that the provider does not need.",
+        approach: "Keep a per-request alias map on the local machine, disable forwarding by default, and reject unsupported request or response formats.",
+        resultsMetrics: ["Outbound masking and local restoration checked with synthetic data"],
+    },
 
 ];

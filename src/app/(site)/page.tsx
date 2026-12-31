@@ -51,7 +51,7 @@ export default function Home() {
             <p className="hero-lede">I’m Varesh — I build computer vision and predictive systems, and the interfaces that make them useful.</p>
             <p className="hero-note">Research-minded, product-obsessed. I care about evidence, evaluation, and the gap between a model that works and a tool people trust.</p>
             <div className="hero-actions"><a className="button-primary" href="#selected-work">Explore selected work <span>↗</span></a><Link className="text-link" href="/chat">Ask about my work ↗</Link><a className="text-link" href="/resume.pdf">View résumé ↗</a></div>
-            <p className="hero-index">16 CASE STUDIES / 3 FLAGSHIP SYSTEMS</p>
+            <p className="hero-index">{projects.length} CASE STUDIES / 3 FLAGSHIP SYSTEMS</p>
           </div>
           <div className="identity-tile">
             <Image src="/portrait.jpg" alt="Varesh Patel" fill priority sizes="(max-width: 800px) 100vw, 33vw" className="identity-photo" />
@@ -128,7 +128,7 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <div className="matrix-footer"><Link className="text-link" href="/projects">View all 16 case studies ↗</Link><a className="text-link" href="https://github.com/Haadesx" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a></div>
+        <div className="matrix-footer"><Link className="text-link" href="/projects">View all {projects.length} case studies ↗</Link><a className="text-link" href="https://github.com/Haadesx" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a></div>
       </section>
 
       <section className="editorial-section reference-awards" id="recognition">
