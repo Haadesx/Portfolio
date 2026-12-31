@@ -43,6 +43,9 @@ const furtherWorkMatch = curationSource.match(/export const furtherWorkSlugs = \
 const furtherWork = furtherWorkMatch
   ? [...furtherWorkMatch[1].matchAll(/["']([^"']+)["']/g)].map((match) => match[1])
   : [];
+if (!furtherWork.includes("privacy-pre-router")) {
+  failures.push("Privacy Pre-Router is not linked from the homepage");
+}
 const ossBlock = curationSource.split("export const openSourceHighlights")[1]?.split("export const archiveGroups")[0] ?? "";
 if (!furtherWorkMatch) failures.push("Missing furtherWorkSlugs curation array");
 if (!ossBlock) failures.push("Missing openSourceHighlights curation block");

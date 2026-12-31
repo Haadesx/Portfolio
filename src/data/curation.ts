@@ -223,7 +223,7 @@ export const archiveGroups: ArchiveGroup[] = [
     id: "systems",
     title: "AI systems & developer tools",
     blurb: "Evaluation harnesses, embedded inference, and tooling for agentic and ML workflows.",
-    slugs: ["crucible", "edge-ai", "m-agent"],
+    slugs: ["crucible", "edge-ai", "m-agent", "privacy-pre-router"],
   },
   {
     id: "open-source",
@@ -239,4 +239,4 @@ export const archiveGroups: ArchiveGroup[] = [
   },
 ];
 
-export const furtherWorkSlugs = ["crucible", "m-agent", "healthtwin"];
+export const furtherWorkSlugs = ["crucible", "m-agent", "healthtwin", "privacy-pre-router"];

@@ -1,0 +1,23 @@
+---
+title: "Privacy Pre-Router"
+---
+
+## What I built
+
+I built a localhost Python proxy for plain-text chat clients that use an OpenAI-compatible API. A model can often answer a question without seeing the email address, phone number, or U.S. Social Security number included in it. The proxy replaces supported identifier formats with aliases before forwarding and restores known aliases in the reply. The mapping stays on the local machine and is scoped to a single request.
+
+## What the provider sees
+
+This is a synthetic example. The alias below is simplified for readability.
+
+- **Entered locally:** `Draft a reminder for reader@example.test.`
+- **Forwarded:** `Draft a reminder for [EMAIL_ALIAS].`
+- **Shown locally:** If the reply includes `[EMAIL_ALIAS]`, the proxy restores it to `reader@example.test`.
+
+## What I checked
+
+I tested the router against a local mock provider with synthetic messages, checking both the payload the provider received and the reply after restoration. The optional, authenticated local inspector shows those stages separately. External forwarding is disabled by default; the router rejects unsupported payloads rather than falling back to the original prompt.
+
+## Limits
+
+The detector covers selected formats, not every way a prompt can identify someone. Unrecognized text can pass unmasked. This is a private prototype for synthetic evaluation, not a hosted service or proof of anonymization or regulatory compliance.
